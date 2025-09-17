@@ -1,0 +1,28 @@
+
+*{margin:0;padding:0;box-sizing:border-box;}
+body,html{font-family:sans-serif;background:#070707;color:#fff;}
+a{text-decoration:none;color:inherit;}
+.navbar{display:flex;justify-content:space-between;align-items:center;padding:10px 20px;background:rgba(0,0,0,0.8);position:fixed;width:100%;top:0;z-index:1000;}
+.navbar .logo{font-weight:bold;color:#FF2D2D;}
+.top-controls{display:flex;align-items:center;gap:10px;}
+.arama-yazi{padding:5px 8px;border-radius:5px;border:none;}
+.arama-buton{padding:5px 10px;background:#FF2D2D;border:none;color:#fff;border-radius:5px;cursor:pointer;}
+.hamburger{display:flex;flex-direction:column;gap:4px;background:none;border:none;cursor:pointer;}
+.hamburger .bar{width:25px;height:3px;background:#FF2D2D;border-radius:2px;}
+.mobile-menu{position:fixed;top:0;right:-100%;width:70%;height:100%;background:#111;padding:2rem;transition:.4s;}
+.mobile-menu.open{right:0;}
+.close-menu{background:none;border:0;color:#fff;font-size:1.5rem;position:absolute;top:10px;right:10px;cursor:pointer;}
+.cards{display:flex;flex-wrap:wrap;gap:15px;justify-content:center;padding-top:50px;}
+.card{background:rgba(10,10,12,0.85);padding:15px;border-radius:12px;width:250px;box-shadow:0 8px 20px rgba(0,0,0,0.5);transition:.3s;opacity:0;transform:translateY(30px);}
+.card.show{opacity:1;transform:translateY(0);}
+.card:hover{transform:scale(1.05);box-shadow:0 12px 30px rgba(0,0,0,0.6);}
+.card h3{color:#FF2D2D;margin-bottom:6px;}
+.card p{font-size:0.9rem;margin-bottom:8px;}
+.devam-btn{padding:5px 10px;background:#FF2D2D;color:#fff;border:none;border-radius:5px;cursor:pointer;}
+.hero{height:90vh;display:flex;justify-content:center;align-items:center;text-align:center;padding-top:60px;}
+.btn{padding:10px 20px;border-radius:20px;background:#FF2D2D;color:#fff;cursor:pointer;}
+.about{padding:60px 20px;text-align:center;}
+.contact{padding:60px 20px;text-align:center;}
+.popup{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.85);justify-content:center;align-items:center;}
+.popup-content{background:#111;padding:20px;border-radius:10px;text-align:center;position:relative;}
+#popup-close{position:absolute;top:5px;right:10px;cursor:pointer;}
